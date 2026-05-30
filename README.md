@@ -119,9 +119,10 @@ Returns an `AvatarResult`:
 | `doteye` | Doteye | 64 | White |
 | `doteyeAlpha` | Doteye Alpha | 64 | Transparent |
 | `doteyePaper` | Doteye Paper | 64 | Transparent (B&W) |
+| `ol` | OL | 72 | White |
 
 ```ts
-import { createAvatar, doteye, doteyeAlpha, doteyePaper } from 'quick-avatar';
+import { createAvatar, doteye, doteyeAlpha, doteyePaper, ol } from 'quick-avatar';
 
 // Solid white background
 const avatar = createAvatar(doteye, { seed: 'user@example.com' });

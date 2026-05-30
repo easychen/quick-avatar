@@ -363,6 +363,7 @@
           <button class="style-tab" onclick="setStyle('doteye-paper', this)">doteyePaper</button>
           <button class="style-tab" onclick="setStyle('jk-alpha', this)">jkAlpha</button>
           <button class="style-tab" onclick="setStyle('jk-alpha-sm', this)">jkAlpha SM</button>
+          <button class="style-tab" onclick="setStyle('ol', this)">ol</button>
         </div>
 
         <div style="margin-top:1rem; padding:1rem; background:#fff; border-radius:var(--radius); border:1px solid var(--border); font-size:.85rem; color:var(--muted); font-family:monospace; line-height:1.8;">
@@ -394,6 +395,7 @@
       <button class="gallery-tab" onclick="showGallery('doteye-paper', this)">doteyePaper <span style="color:var(--muted);font-weight:400;margin-left:.3rem">64 · B&amp;W</span></button>
       <button class="gallery-tab" onclick="showGallery('jk-alpha', this)">jkAlpha <span style="color:var(--muted);font-weight:400;margin-left:.3rem">56 · transparent</span></button>
       <button class="gallery-tab" onclick="showGallery('jk-alpha-sm', this)">jkAlpha SM <span style="color:var(--muted);font-weight:400;margin-left:.3rem">56 · 512px</span></button>
+      <button class="gallery-tab" onclick="showGallery('ol', this)">ol <span style="color:var(--muted);font-weight:400;margin-left:.3rem">72 avatars</span></button>
     </div>
     <div class="gallery-grid" id="galleryGrid"></div>
   </div>
@@ -551,7 +553,7 @@ res.<span class="fn">end</span>(avatar.<span class="fn">toBuffer</span>());
 
 <script>
   const CDN = 'https://cdn.jsdelivr.net/npm/quick-avatar/dist/sets';
-  const SET_COUNTS = { 'doteye': 64, 'doteye-alpha': 64, 'doteye-paper': 64, 'jk-alpha': 56, 'jk-alpha-sm': 56 };
+  const SET_COUNTS = { 'doteye': 64, 'doteye-alpha': 64, 'doteye-paper': 64, 'jk-alpha': 56, 'jk-alpha-sm': 56, 'ol': 72 };
 
   function hashSeed(seed, total) {
     let h = 5381;
